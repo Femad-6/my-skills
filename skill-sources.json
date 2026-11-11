@@ -469,5 +469,707 @@
       }
     }
   ],
-  "hash_mode": "sha256; text files without NUL normalized from CRLF to LF, binary files unchanged"
+  "hash_mode": "sha256; text files without NUL normalized from CRLF to LF, binary files unchanged",
+  "upstream_updates": [
+    {
+      "name": "agent-eval",
+      "destination": ".github/skills/agent-eval",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "agent-harness-construction",
+      "destination": ".github/skills/agent-harness-construction",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e7fb390a6663b46ea5d3c2876753a5ce32ba3bad1889686b21a42894caa1742d",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "agentic-engineering",
+      "destination": ".github/skills/agentic-engineering",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "c626eb66387447af2878a686977e3e95476fe441a46dcab82f3163d7f8e2b66d",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "ai-first-engineering",
+      "destination": ".github/skills/ai-first-engineering",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "114913bdcb6127392df56d96f7f1312f36c74d69c278dece6d377b9bd92123a5",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "ai-regression-testing",
+      "destination": ".github/skills/ai-regression-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "83f2f5c4083af5762dd658f742d4a390eb3a6f969d835f69e8f47efba296c127",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "android-clean-architecture",
+      "destination": ".github/skills/android-clean-architecture",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "20cbb9d7778462c549ccd32c830c0004fc7b92cfa009db99900d773373115f12",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "api-design",
+      "destination": ".github/skills/api-design",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "250e464413a13c0eb93cc73447b423df1f9aa8e4f80e5e68c41f895b2c33e352",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "architecture-decision-records",
+      "destination": ".github/skills/architecture-decision-records",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "263b20e81801aa5fa7e75eaec6c38345c0ac028ca0edbd67b1b9071c5fcbe11f",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "blueprint",
+      "destination": ".github/skills/blueprint",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "878eae8ed0ea4d46d21c8f88d471f6ffce7b0815202a43501060a163e7f446f3",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "click-path-audit",
+      "destination": ".github/skills/click-path-audit",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "662fc5d02483bcd8ff799d6d3109a38da673182341cfc14445e9076fcd920162",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "codebase-onboarding",
+      "destination": ".github/skills/codebase-onboarding",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "ef88873a4b0d0fe155c0a196ffecd5c7b5e28edd00fbbdb5c1fd2ca8fd0eb6f0",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "compose-multiplatform-patterns",
+      "destination": ".github/skills/compose-multiplatform-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "37a50a5eb0a717eebac646360dbd8828f626236ec04d98d8c4a6b191a5efb0d0",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "content-hash-cache-pattern",
+      "destination": ".github/skills/content-hash-cache-pattern",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "c0242ee2fcb5c096d0625cb6957481fce2266e92985036795f5b5c13c329d802",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "cpp-coding-standards",
+      "destination": ".github/skills/cpp-coding-standards",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "f870b47d3493b0ad0b6e3808a679ac3c429b60f03193af6c9dc0e0d9e6981436",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "cpp-testing",
+      "destination": ".github/skills/cpp-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "a92fb5da9b7e3cd1b4dee185b3eb9d0a55352af6396bf996d2eef72d683784df",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "database-migrations",
+      "destination": ".github/skills/database-migrations",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "dad2f1964295eee14a96e06213ce3f60992bbcdc1f37a50c828bbc2e1abd79dd",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "deep-research",
+      "destination": ".github/skills/deep-research",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "deployment-patterns",
+      "destination": ".github/skills/deployment-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "b864abd1954570c4a469b7e1deb897e57858d25db2fd98d035ff7bca4a15b9b6",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "django-patterns",
+      "destination": ".github/skills/django-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "14abe2b635054dff872c07d4993057e614b48ac718c0431f1299931be7d69516",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "django-tdd",
+      "destination": ".github/skills/django-tdd",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "20bd5378fb9b76b396916daa8781dd45eef6336e5d4b3a46edb0c3e4eefaf074",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "django-verification",
+      "destination": ".github/skills/django-verification",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "01d2d2a8382737fefff259fe7624e1928e373a7772e220535dbea128373e81a2",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "documentation-lookup",
+      "destination": ".github/skills/documentation-lookup",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "81ad2b5b4acbe02259f4b6cbfd9111d81d5cfe51025051b6048959c45f6516c1",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "e2e-testing",
+      "destination": ".github/skills/e2e-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "b0e00e7e17cb259101139900816c5528aed18dd10bcf5f9cb42cfc35baf8a755",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "enterprise-agent-ops",
+      "destination": ".github/skills/enterprise-agent-ops",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "468a10e507520d1fd2f15e5cf326499456206740697fd9462570321996ddfb35",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "exa-search",
+      "destination": ".github/skills/exa-search",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "ebc8e7ab299a6649f575e218f0c25f4d869017b8ad4b5f7725cedceaf82700e5",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "flutter-dart-code-review",
+      "destination": ".github/skills/flutter-dart-code-review",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "5ceac13c9b99c97340f9a47c081737aceee1f803ed9045b7fbc980243b01db03",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "foundation-models-on-device",
+      "destination": ".github/skills/foundation-models-on-device",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "4f239588e43f7ff0d6415cdcd2c85528a854cdd712986c00c690c6d3cb09491e",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "frontend-patterns",
+      "destination": ".github/skills/frontend-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "golang-testing",
+      "destination": ".github/skills/golang-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e3399562c58590dfcbd09bfcbf8f401120a2ded0418eb33bbfca6c697ac485ad",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "investor-materials",
+      "destination": ".github/skills/investor-materials",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e2c8d64412e2af9a2def3144b3d1e32f0fd69c724f2d17615fcf5a9bfa5f01cc",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "jpa-patterns",
+      "destination": ".github/skills/jpa-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "bcdd45c5e435df259856b20aae47182209b0467b542eacfc7e32bcf452326839",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "kotlin-coroutines-flows",
+      "destination": ".github/skills/kotlin-coroutines-flows",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "ed7d895ecd6c717fbdbf7f1469110df74a6337792acd1232c4ad7286abee76e4",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "kotlin-exposed-patterns",
+      "destination": ".github/skills/kotlin-exposed-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "dda4952840ddff31a9ea4ad7161dd75fbc13ff73ebf73d5ee9fa42fcce287167",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "kotlin-ktor-patterns",
+      "destination": ".github/skills/kotlin-ktor-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "f2fa0b135ad0f37ee7a79dd346d236758f25c60c525de451bba28678659a5261",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "kotlin-patterns",
+      "destination": ".github/skills/kotlin-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e519234772a3697763ad484908d180c4c653439fea75a56c03440c272f9f0896",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "kotlin-testing",
+      "destination": ".github/skills/kotlin-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "13e39ad65e86e86c22fbdb6273bdc8d17d3784c221a8f08207a1e9e2e9c29a0a",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "laravel-patterns",
+      "destination": ".github/skills/laravel-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "6fa9d96a7b944ef9775e2ecb93a56bc29d6219e34eb5af491792638fc5cb46b4",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "liquid-glass-design",
+      "destination": ".github/skills/liquid-glass-design",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "6e424b8daba26c92a8283cd3e5b35c7b2bc78a0a9fc07821a5939027090b8e43",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "nutrient-document-processing",
+      "destination": ".github/skills/nutrient-document-processing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "2a8096af72efaeb29a4221929ac1f1ea9d97b95d44316720764fb7c191c7a5b9",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "nuxt4-patterns",
+      "destination": ".github/skills/nuxt4-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "8f99946d5aa8e11dae8ba1ade746a6a803efcba63ba8b618dbf7748331c14e47",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "perl-patterns",
+      "destination": ".github/skills/perl-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "617ced86628e866a6242ef763ec736d5f7ee3fa0a5afc34236d808db6de9c4b3",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "perl-testing",
+      "destination": ".github/skills/perl-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "17723ed2249fa98d4ee7affc53bb479898725eb1a7466d46871bf215317fb79e",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "postgres-patterns",
+      "destination": ".github/skills/postgres-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "9c8c391ae9e9aa87faa7ca091e1d395c97766df14080d0bfbea8a97721776163",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "python-patterns",
+      "destination": ".github/skills/python-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "103e0130dac33a49d26705fc5a2df804980fcab6a0138d65bc7f370a987d49f6",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "pytorch-patterns",
+      "destination": ".github/skills/pytorch-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "ralphinho-rfc-pipeline",
+      "destination": ".github/skills/ralphinho-rfc-pipeline",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "00d92ba603b5989a243b1d4c2f5442bb8451f1153dce2c42aed2a60c821507d6",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "regex-vs-llm-structured-text",
+      "destination": ".github/skills/regex-vs-llm-structured-text",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "5d7d04591ad656ba7b8064b2fa25e83936f8bd077449dac6cc599b4c41ce662a",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "rust-patterns",
+      "destination": ".github/skills/rust-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "51379df2bd92a482309e109e5a210210842594f660cceeb2d68d18e995108edf",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "rust-testing",
+      "destination": ".github/skills/rust-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "02a9a40dcc42dd21d14730d29b13ee0a8b274694360585dc0fadb2602eb56ddf",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "santa-method",
+      "destination": ".github/skills/santa-method",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "942eb2301d759aec427771866779b431fa10129d11a4f058583770f68ca6baa7",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "security-review",
+      "destination": ".github/skills/security-review",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "cloud-infrastructure-security.md": "7d9a83852475a9396e04c59c73df84ac24ee0f41322016de7c11c62138c2a8ca",
+        "SKILL.md": "b9eb6416eebc8dda046674f0a2dbb3be88aff526d182b60a0f55998d3d6d0d8d",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "security-scan",
+      "destination": ".github/skills/security-scan",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "74bc3006fb15eef9cea6bf70a4e9cc45ec118ef00733d1c8226c9dc428f8d658",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "springboot-patterns",
+      "destination": ".github/skills/springboot-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "ff1884a8492d078d1bbb35f3ce0a8ae25f1ad95dab8596f4944a7c3110680946",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "springboot-security",
+      "destination": ".github/skills/springboot-security",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "566ecf928bf76812d15efd62e2f00841652e1618f0a97d8dda93e1c247a162c5",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "springboot-tdd",
+      "destination": ".github/skills/springboot-tdd",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e4bd145484d93fb569eb0e1a09ffeb5cca68533d63c83805146b111c48bba172",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "springboot-verification",
+      "destination": ".github/skills/springboot-verification",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "c9449f169a3b920fd01875e3b2b2712c743c5fe8f469d2eabfe78886c590d04a",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "swift-actor-persistence",
+      "destination": ".github/skills/swift-actor-persistence",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "438f75a3f37db2b8db699fb5d27a7207d0f31eace31d057b775ad152d6462c5c",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "swift-concurrency-6-2",
+      "destination": ".github/skills/swift-concurrency-6-2",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "00aed6a804ff7dc9b37d119cdb115d0869643dd84caf3c01d7f058398ab1955a",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "swift-protocol-di-testing",
+      "destination": ".github/skills/swift-protocol-di-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "1e0b9fddf0a731956cdc686fb55dfa1862a5f172a5140299f4ec9d95c7a5e6e9",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "swiftui-patterns",
+      "destination": ".github/skills/swiftui-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "79e3c8b5b7c38fa04778b1084cddc2f8db5f671e682b0e9c1d5bd2f95800f690",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    },
+    {
+      "name": "verification-loop",
+      "destination": ".github/skills/verification-loop",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "9ee288d426660b0c785f534a003a4960fb4d8083a21302d8a4fd9b035b2edbb1",
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+      }
+    }
+  ],
+  "manual_merges": [
+    {
+      "name": "golang-patterns",
+      "destination": ".github/skills/golang-patterns",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "baseline": "7331da016ea25578fc2654588616ae4863df77a0",
+      "merge": "partial: selected example fix; remaining lint/runtime compatibility not asserted",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+        "SKILL.md": "a4e9633df6221cb056d30e52129aabd6a2d3928524ad29a2bfc7d6d3b05743a4"
+      }
+    },
+    {
+      "name": "python-testing",
+      "destination": ".github/skills/python-testing",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "version": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "baseline": "7331da016ea25578fc2654588616ae4863df77a0",
+      "merge": "partial: selected example fix; remaining lint/runtime compatibility not asserted",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+        "SKILL.md": "f605843d4ea75d3370583650d3a553dd4b7ff0241344fc300a90fcb0bc98f0e5"
+      }
+    }
+  ]
 }

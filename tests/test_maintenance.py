@@ -17,7 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 class MetadataTests(unittest.TestCase):
     def test_imported_snapshots_match_recorded_hashes(self):
         manifest = json.loads((ROOT / 'skill-sources.json').read_text(encoding='utf-8'))
-        for item in manifest['imports']:
+        snapshots = (manifest['imports'] + manifest.get('upstream_updates', [])
+                     + manifest.get('manual_merges', []))
+        for item in snapshots:
             directory = ROOT / item['destination']
             for relative, expected in item['files'].items():
                 with self.subTest(skill=item['name'], file=relative):
