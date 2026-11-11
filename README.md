@@ -4,10 +4,10 @@
 
 ## 目录
 
-- `.github/skills/`：149 个技能入口，沿用原仓库布局；请按任务挑选，不建议一次启用全部。
+- `.github/skills/`：147 个技能入口，沿用原仓库布局；请按任务挑选，不建议一次启用全部。
 - `optional-skills/`：2 个有额外依赖的技能（`migrate-to-codex`、`typesafe-ai`），默认不放进项目技能目录。
 - `skill-sources.json`：24 项新导入、61 项完整上游更新和 2 项择取修复的来源、版本、许可证与逐文件 SHA-256（文本LF归一化，二进制不变）。
-- `docs/skill-audit-2026-11-11.md`：原127项逐项审计、修复范围与移除候选。
+- `docs/skill-audit-2026-11-11.md`：原127项逐项审计、修复范围与已确认移除项。
 - `docs/ecc-upstream-decisions.md`：原技能与真实上游逐项比较，列出61项合入与43项暂缓。
 - `docs/plugin-and-local-skill-catalog.md`：本地插件版本、重复项、未导入原因与宿主依赖。
 - `third_party/`：上游许可证；每个导入技能内也保留随附许可和字体许可。
@@ -22,7 +22,7 @@
 - 为宿主专用命令、缺失的 ECC 脚本、监控、采集和上下文估算明确依赖与证据范围。
 - 不上传本地受限制的 docx/pptx/xlsx 或 Proprietary 插件缓存；账号连接与专用运行时仍需通过原插件安装。
 - 未复制旧版 Superpowers、重复的跨宿主副本或空壳 template；未删除本机已安装技能与缓存。
-- safety-guard、project-guidelines-example 两个移除候选仍等待用户确认；前者已标明没有实现并禁用自动调用，后者已完整保存在 docs/examples。
+- 经用户明确确认，已移除 safety-guard、project-guidelines-example 两个技能入口；后者原文完整保存在 docs/examples。
 
 Superpowers 部分流程需要子代理、Git worktree 和宿主工具映射。仓库保存了其 references，但复制技能不等于安装插件、注册工具或保证跨宿主兼容。技能发现方式以目标代理当前能力为准；Copilot 可沿用 `.github/skills`，Codex 可按需安装到 `.agents/skills`。
 

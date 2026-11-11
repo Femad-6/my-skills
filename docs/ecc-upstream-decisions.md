@@ -125,3 +125,7 @@
 
 - golang-patterns：合入缓冲池别名修复，不合入尚未核验的govet配置变更。
 - python-testing：合入FastAPI异步fixture及lifespan示例，列明新增依赖；尚未在真实应用上运行验证。
+
+## 后续已批准移除
+
+用户明确同意后，已移除 safety-guard 和 project-guidelines-example 的技能入口；project-guidelines-example 完整内容保留在 docs/examples。以上上游审查分类为移除前的127项基线分类，便于追溯。

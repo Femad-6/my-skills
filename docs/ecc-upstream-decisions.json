@@ -2109,5 +2109,14 @@
       "name": "python-testing",
       "action": "合入FastAPI生命周期/异步fixture修复并显式列出依赖；真实应用生命周期未运行验证。"
     }
-  ]
+  ],
+  "subsequent_approved_removals": {
+    "authorization": "User explicitly approved removal of these two skill entry files.",
+    "paths": [
+      ".github/skills/safety-guard/SKILL.md",
+      ".github/skills/project-guidelines-example/SKILL.md"
+    ],
+    "preserved_example": "docs/examples/project-guidelines-example.md",
+    "note": "Original review decisions above describe the pre-removal baseline."
+  }
 }
