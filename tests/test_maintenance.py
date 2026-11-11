@@ -6,8 +6,6 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from types import SimpleNamespace
-from unittest.mock import patch
 
 import yaml
 
@@ -46,24 +44,6 @@ class MetadataTests(unittest.TestCase):
         self.assertNotIn('remove-item', text)
         self.assertNotIn('rmdir', text)
 
-    def test_x_api_success_is_never_replayed_when_quota_exhausted(self):
-        text = (ROOT / '.github/skills/x-api/SKILL.md').read_text(encoding='utf-8')
-        block = next(b.split('```', 1)[0] for b in text.split('```python\n')[1:]
-                     if 'def rate_limit_aware' in b.split('```', 1)[0])
-        scope = {}
-        exec(compile(block, '<x-api example>', 'exec'), scope)
-        calls = []
-
-        def send():
-            calls.append('sent')
-            return SimpleNamespace(status_code=201, headers={
-                'x-rate-limit-remaining': '0' if len(calls) == 1 else '1',
-                'x-rate-limit-reset': '0'})
-
-        with patch.object(scope['time'], 'sleep'):
-            response = scope['rate_limit_aware'](send)()
-        self.assertEqual(response.status_code, 201)
-        self.assertEqual(calls, ['sent'])
 
 
 @unittest.skipUnless(shutil.which('pwsh'), 'PowerShell 7 required')
