@@ -1,3 +1,12 @@
+---
+name: canary-watch
+description: "Use when checking an authorized deployment during the current session or reviewing a separately configured monitoring system."
+---
+
+## Repository compatibility (2026-11-11)
+
+This document does not start a background monitor, scheduler or notification service. For a deployment run, check progress in the current session; persistent monitoring requires a separately configured and authorized service. Slash command examples are workflow descriptions, not bundled executables.
+
 # Canary Watch — Post-Deploy Monitoring
 
 ## When to Use

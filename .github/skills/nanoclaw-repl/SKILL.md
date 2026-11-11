@@ -4,6 +4,10 @@ description: Operate and extend NanoClaw v2, ECC's zero-dependency session-aware
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+This skill requires the full ECC installation containing scripts/claw.js; that executable is not bundled here. Copying this folder does not install a REPL. Confirm the executable and its version before following the examples.
+
 # NanoClaw REPL
 
 Use this skill when running or extending `scripts/claw.js`.

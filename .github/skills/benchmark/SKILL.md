@@ -1,3 +1,12 @@
+---
+name: benchmark
+description: "Use when measuring an application performance baseline or comparing a change against recorded measurements."
+---
+
+## Repository compatibility (2026-11-11)
+
+This repository supplies a procedure, not an installed /benchmark command. Use real application measurements and an available load-test tool. Report the tool, workload, baseline and uncertainty; never fill the sample report with invented numbers.
+
 # Benchmark — Performance Baseline & Regression Detection
 
 ## When to Use

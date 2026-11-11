@@ -1,3 +1,12 @@
+---
+name: browser-qa
+description: "Use when checking a running web interface for interaction, layout, accessibility, or browser regressions."
+---
+
+## Repository compatibility (2026-11-11)
+
+Discover the current browser tools before use; tool namespace examples below are not guaranteed to exist. This repository does not install browser automation. Report only interactions and metrics actually observed; a screenshot alone does not establish Web Vitals.
+
 # Browser QA — Automated Visual Testing & Interaction
 
 ## When to Use
@@ -74,7 +83,7 @@ Uses the browser automation MCP (claude-in-chrome, Playwright, or Puppeteer) to 
 ## Integration
 
 Works with any browser MCP:
-- `mChild__claude-in-chrome__*` tools (preferred — uses your actual Chrome)
+- An installed browser connector (discover its actual tool names)
 - Playwright via `mcp__browserbase__*`
 - Direct Puppeteer scripts
 

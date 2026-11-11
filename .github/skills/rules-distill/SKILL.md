@@ -4,6 +4,10 @@ description: "Scan skills to extract cross-cutting principles and distill them i
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+For this repository, pass the explicit skill directory: bash .github/skills/rules-distill/scripts/scan-skills.sh "$PWD/.github/skills" from the repository root. The bundled scanner also reads user-level Claude directories by default; list that scope before running it. It does not automatically discover every Codex/Copilot installation.
+
 # Rules Distill
 
 Scan installed skills, extract cross-cutting principles that appear in multiple skills, and distill them into rules — appending to existing rule files, revising outdated content, or creating new rule files.

@@ -1,3 +1,12 @@
+---
+name: product-lens
+description: "Use when reviewing product journeys, user friction, and hypotheses that require user or business evidence."
+---
+
+## Repository compatibility (2026-11-11)
+
+The /product-lens examples are an agent workflow, not an installed command. Code inspection can suggest product hypotheses; revenue, conversion, retention and user behavior require actual data or user evidence.
+
 # Product Lens — Think Before You Build
 
 ## When to Use

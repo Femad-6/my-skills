@@ -4,6 +4,10 @@ description: Multi-agent orchestration using dmux (tmux pane manager for AI agen
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+Requires an installed dmux/tmux environment. scripts/orchestrate-worktrees.js belongs to the full ECC repository and is not bundled here. The related examples are not runnable from this skill alone; use the matching ECC installation or available native worktree tools.
+
 # dmux Workflows
 
 Orchestrate parallel AI agent sessions using dmux, a tmux pane manager for agent harnesses.

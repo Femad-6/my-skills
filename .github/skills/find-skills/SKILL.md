@@ -57,7 +57,7 @@ For example:
 The command will return results like:
 
 ```
-Install with bash /path/to/skill/scripts/install-skill.sh vercel-labs/agent-skills@vercel-react-best-practices
+Install with npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices
 
 vercel-labs/agent-skills@vercel-react-best-practices
 └ https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices
@@ -78,26 +78,28 @@ I found a skill that might help! The "vercel-react-best-practices" skill provide
 React and Next.js performance optimization guidelines from Vercel Engineering.
 
 To install it:
-bash /path/to/skill/scripts/install-skill.sh vercel-labs/agent-skills@vercel-react-best-practices
+npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices
 
 Learn more: https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices
 ```
 
 ### Step 4: Install the Skill
 
-If the user wants to proceed, use the `install-skill.sh` script to install the skill and automatically link it to the project:
+If the user wants to proceed, use the Skills CLI to select the skill and target agent:
 
 ```bash
-bash /path/to/skill/scripts/install-skill.sh <owner/repo@skill-name>
+npx skills add <owner/repo> --skill <skill-name>
 ```
 
 For example, if the user wants to install `vercel-react-best-practices`:
 
 ```bash
-bash /path/to/skill/scripts/install-skill.sh vercel-labs/agent-skills@vercel-react-best-practices
+npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices
 ```
 
-The script will install the skill globally to `skills/custom/`
+The CLI defaults to project installation; use `-g` only when the user requests a global install. Check `npx skills --help` for the installed version.
+
+Source checked: https://github.com/vercel-labs/skills (2026-11-11).
 
 ## Common Skill Categories
 

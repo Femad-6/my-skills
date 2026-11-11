@@ -1,8 +1,12 @@
 ---
 name: data-scraper-agent
-description: Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Scrapes on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.
+description: "Use when building an authorized public-data collection workflow with separately configured storage, provider credentials and scheduling."
 origin: community
 ---
+
+## Repository compatibility (2026-11-11)
+
+This is an architecture example, not a running scheduled service. Credentials, storage, provider quotas and a scheduler are separate dependencies. Quota and price examples below are historical illustrations, not verified current allowances. Confirm them with the actual provider before selecting a plan or enabling a scheduled job.
 
 # Data Scraper Agent
 
@@ -40,7 +44,7 @@ schedule   summarises Sheets /
 |---|---|---|
 | **Scraping** | `requests` + `BeautifulSoup` | No cost, covers 80% of public sites |
 | **JS-rendered sites** | `playwright` (free) | When HTML scraping fails |
-| **AI enrichment** | Gemini Flash via REST API | 500 req/day, 1M tokens/day — free |
+| **AI enrichment** | Gemini Flash via REST API | Verify current model quotas and pricing |
 | **Storage** | Notion API | Free tier, great UI for review |
 | **Schedule** | GitHub Actions cron | Free for public repos |
 | **Learning** | JSON feedback file in repo | Zero infra, persists in git |
@@ -761,4 +765,4 @@ Before marking the agent complete:
 
 A complete working agent built with this exact architecture would scrape 4+ sources,
 batch Gemini calls, learn from Applied/Rejected decisions stored in Notion, and run
-100% free on GitHub Actions. Follow Steps 1–9 above to build your own.
+Costs and quotas depend on the current provider plan. Follow Steps 1–9 above to build your own.

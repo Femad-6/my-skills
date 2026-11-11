@@ -4,6 +4,10 @@ description: "Patterns and architectures for autonomous Claude Code loops — fr
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+This is the detailed reference for loop patterns. Use [continuous-agent-loop](../continuous-agent-loop/SKILL.md) as the overview; the overview does not replace these details. Examples using scripts/claw.js or ECC commands require the complete matching ECC installation and explicit authorization for autonomous execution.
+
 # Autonomous Loops Skill
 
 > Compatibility note (v1.8.0): `autonomous-loops` is retained for one release.

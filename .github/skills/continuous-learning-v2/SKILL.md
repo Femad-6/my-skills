@@ -5,6 +5,10 @@ origin: ECC
 version: 2.1.0
 ---
 
+## Repository compatibility (2026-11-11)
+
+Hooks must be installed, enabled and observed firing before claiming collection works. The repository includes observer scripts but not all slash commands or host settings shown below. Confirm the target runtime and command dependencies before enabling collection; do not upload captured session data as part of skill distribution.
+
 # Continuous Learning v2.1 - Instinct
 -Based Architecture
 
@@ -37,7 +41,7 @@ An advanced learning system that turns your Claude Code sessions into reusable k
 
 | Feature | v1 | v2 |
 |---------|----|----|
-| Observation | Stop hook (session end) | PreToolUse/PostToolUse (100% reliable) |
+| Observation | Stop hook (session end) | PreToolUse/PostToolUse (requires enabled and verified hooks) |
 | Analysis | Main context | Background agent (Haiku) |
 | Granularity | Full skills | Atomic "instincts" |
 | Confidence | None | 0.3-0.9 weighted |
@@ -82,7 +86,7 @@ Use functional patterns over classes when appropriate.
 ```
 Session Activity (in a git repo)
       |
-      | Hooks capture prompts + tool use (100% reliable)
+      | Hooks capture prompts + tool use (requires enabled and verified hooks)
       | + detect project context (git remote / repo path)
       v
 +---------------------------------------------+
@@ -331,12 +335,12 @@ Confidence evolves over time:
 
 ## Why Hooks vs Skills for Observation?
 
-> "v1 relied on skills to observe. Skills are probabilistic -- they fire ~50-80% of the time based on Claude's judgment."
+> "v1 relied on skills to observe. Skill activation is model- and host-dependent; no activation percentage was measured in this repository."
 
-Hooks fire **100% of the time**, deterministically. This means:
-- Every tool call is observed
-- No patterns are missed
-- Learning is comprehensive
+Installed and enabled hooks provide explicit observation points; verify that they fire in the target runtime. Validate the following before relying on the observations:
+- Which tool events the configured hooks cover
+- Whether failed hooks, interrupted sessions, or storage errors cause missing observations
+- Which learning conclusions the captured evidence actually supports
 
 ## Backward Compatibility
 

@@ -1,7 +1,12 @@
 ---
+name: skill-stocktake
 description: "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation."
 origin: ECC
 ---
+
+## Repository compatibility (2026-11-11)
+
+Explicitly inventory the requested directories, including .github/skills or .agents/skills when applicable. The bundled Bash scanner defaults to Claude paths; an explicit path overrides its project scan, but it still scans configured user-level paths. Separate static inspection, current-source verification and runtime testing. Missing usage logs do not show a skill is unused.
 
 # skill-stocktake
 

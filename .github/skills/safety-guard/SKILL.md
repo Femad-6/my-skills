@@ -1,3 +1,13 @@
+---
+name: safety-guard
+description: "Use only when reviewing the unimplemented safety guard design; this document does not enforce permissions or install hooks."
+disable-model-invocation: true
+---
+
+## Repository compatibility (2026-11-11)
+
+Reference only: this repository does not include the interception hooks, a freeze implementation, or /safety-guard commands described below. This file cannot enforce permissions. Real restrictions must come from the host sandbox and project instructions. Automatic invocation is disabled while removal awaits confirmation.
+
 # Safety Guard — Prevent Destructive Operations
 
 ## When to Use

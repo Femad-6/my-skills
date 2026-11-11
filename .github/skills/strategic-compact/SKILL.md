@@ -4,6 +4,10 @@ description: Suggests manual context compaction at logical intervals to preserve
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+The included helper is suggest-compact.sh and requires Bash; the JSON below is for Claude hooks, not Codex/Copilot settings. Copying this folder does not register the hook or guarantee preservation of all session context.
+
 # Strategic Compact Skill
 
 Suggests manual `/compact` at strategic points in your workflow rather than relying on arbitrary auto-compaction.
@@ -30,7 +34,7 @@ Strategic compaction at logical boundaries:
 
 ## How It Works
 
-The `suggest-compact.js` script runs on PreToolUse (Edit/Write) and:
+The `suggest-compact.sh` script runs on PreToolUse (Edit/Write) and:
 
 1. **Tracks tool calls** — Counts tool invocations in session
 2. **Threshold detection** — Suggests at configurable threshold (default: 50 calls)
@@ -46,11 +50,11 @@ Add to your `~/.claude/settings.json`:
     "PreToolUse": [
       {
         "matcher": "Edit",
-        "hooks": [{ "type": "command", "command": "node ~/.claude/skills/strategic-compact/suggest-compact.js" }]
+        "hooks": [{ "type": "command", "command": "bash ~/.claude/skills/strategic-compact/suggest-compact.sh" }]
       },
       {
         "matcher": "Write",
-        "hooks": [{ "type": "command", "command": "node ~/.claude/skills/strategic-compact/suggest-compact.js" }]
+        "hooks": [{ "type": "command", "command": "bash ~/.claude/skills/strategic-compact/suggest-compact.sh" }]
       }
     ]
   }

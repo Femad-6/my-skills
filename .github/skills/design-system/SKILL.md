@@ -1,3 +1,12 @@
+---
+name: design-system
+description: "Use when auditing or defining consistent design tokens, components, and interface conventions."
+---
+
+## Repository compatibility (2026-11-11)
+
+The /design-system examples describe a workflow performed by the agent, not a bundled command or design-system runtime. Derive tokens from the actual project and check changes against its existing components.
+
 # Design System — Generate & Audit Visual Systems
 
 ## When to Use

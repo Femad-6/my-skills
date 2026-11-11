@@ -4,6 +4,10 @@ description: Patterns for continuous autonomous agent loops with quality gates, 
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+This is an overview, not a replacement for [autonomous-loops](../autonomous-loops/SKILL.md). The /quality-gate and /harness-audit commands are not implemented by this repository. Discover the installed host capabilities before using those names; otherwise perform and report the equivalent authorized checks directly.
+
 # Continuous Agent Loop
 
 This is the v1.8+ canonical loop skill name. It supersedes `autonomous-loops` while keeping compatibility for one release.

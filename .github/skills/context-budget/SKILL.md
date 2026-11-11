@@ -4,6 +4,10 @@ description: Audits Claude Code context window consumption across agents, skills
 origin: ECC
 ---
 
+## Measurement boundary (2026-11-11)
+
+Separate cached files, configured components, currently enabled components, and content actually loaded into this session. File size and cache counts measure storage, not active context use. Tool discovery and skill loading may be lazy. Report unavailable runtime token telemetry as unavailable; do not infer it from installed files.
+
 # Context Budget
 
 Analyze token overhead across every loaded component in a Claude Code session and surface actionable optimizations to reclaim context space.
@@ -20,7 +24,7 @@ Analyze token overhead across every loaded component in a Claude Code session an
 
 ### Phase 1: Inventory
 
-Scan all component directories and estimate token consumption:
+Inventory the authorized directories and estimate static text volume, separately from measured runtime context:
 
 **Agents** (`agents/*.md`)
 - Count lines and tokens per file (words × 1.3)
@@ -39,7 +43,7 @@ Scan all component directories and estimate token consumption:
 
 **MCP Servers** (`.mcp.json` or active MCP config)
 - Count configured servers and total tool count
-- Estimate schema overhead at ~500 tokens per tool
+- Measure the schemas actually exposed to the session where possible; do not use a fixed per-tool token cost as runtime evidence
 - Flag: servers with >20 tools, servers that wrap simple CLI commands (`gh`, `git`, `npm`, `supabase`, `vercel`)
 
 **CLAUDE.md** (project + user-level)
@@ -74,9 +78,9 @@ Produce the context budget report:
 Context Budget Report
 ═══════════════════════════════════════
 
-Total estimated overhead: ~XX,XXX tokens
-Context model: Claude Sonnet (200K window)
-Effective available context: ~XXX,XXX tokens (XX%)
+Static text-volume estimate (not measured active context): ~XX,XXX tokens
+Context model/window: read from the active host, otherwise unavailable
+Measured available context: host telemetry, otherwise unavailable
 
 Component Breakdown:
 ┌─────────────────┬────────┬───────────┐
@@ -107,9 +111,9 @@ In verbose mode, additionally output per-file token counts, line-by-line breakdo
 **Basic audit**
 ```
 User: /context-budget
-Skill: Scans setup → 16 agents (12,400 tokens), 28 skills (6,200), 87 MCP tools (43,500), 2 CLAUDE.md (1,200)
+Skill: Inventories configured files and tools, then reports static text estimates separately from measured active context.
        Flags: 3 heavy agents, 14 MCP servers (3 CLI-replaceable)
-       Top saving: remove 3 MCP servers → -27,500 tokens (47% overhead reduction)
+       Potential saving: measure the schema delta for the tools actually exposed before recommending any removal.
 ```
 
 **Verbose mode**
@@ -122,14 +126,14 @@ Skill: Full report + per-file breakdown showing planner.md (213 lines, 1,840 tok
 **Pre-expansion check**
 ```
 User: I want to add 5 more MCP servers, do I have room?
-Skill: Current overhead 33% → adding 5 servers (~50 tools) would add ~25,000 tokens → pushes to 45% overhead
-       Recommendation: remove 2 CLI-replaceable servers first to stay under 40%
+Skill: Identify which tools will actually be exposed and whether discovery is lazy.
+       Measure the active schema delta when the host provides telemetry; otherwise report it as unavailable.
 ```
 
 ## Best Practices
 
 - **Token estimation**: use `words × 1.3` for prose, `chars / 4` for code-heavy files
-- **MCP is the biggest lever**: each tool schema costs ~500 tokens; a 30-tool server costs more than all your skills combined
-- **Agent descriptions are loaded always**: even if the agent is never invoked, its description field is present in every Task tool context
+- **MCP schema measurement**: compare the actual exposed schemas and host loading policy; neither server count nor a fixed cost establishes active overhead
+- **Agent descriptions**: inspect what the current host exposes; do not assume every installed description is loaded
 - **Verbose mode for debugging**: use when you need to pinpoint the exact files driving overhead, not for regular audits
 - **Audit after changes**: run after adding any agent, skill, or MCP server to catch creep early

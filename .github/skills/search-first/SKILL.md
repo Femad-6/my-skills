@@ -4,6 +4,10 @@ description: Research-before-coding workflow. Search for existing tools, librari
 origin: ECC
 ---
 
+## Repository compatibility (2026-11-11)
+
+Research-first is the portable workflow. A named researcher agent and Claude settings are optional host integrations; if absent, inspect available tools and do the research directly. Do not install or configure an agent solely because a sample names it.
+
 # /search-first — Research Before You Code
 
 Systematizes the "search for existing solutions before implementing" workflow.

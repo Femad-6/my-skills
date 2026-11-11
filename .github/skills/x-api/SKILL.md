@@ -1,11 +1,12 @@
-
-
-```yaml
 ---
 name: x-api
 description: X/Twitter API integration for posting tweets, threads, reading timelines, search, analytics, and account management. Covers OAuth 2.0 (recommended) and OAuth 1.0a, rate limits, media uploads, and platform-native content posting. Use when the user wants to interact with X programmatically (tweet, thread, search, timeline, bot, schedule, analytics).
 origin: ECC
 ---
+
+## Repository compatibility (2026-11-11)
+
+The rate-limit example returns the original response and never replays a write request. Current API access tiers, quotas, character limits and media endpoints must be checked against X documentation before live use; those external services were not exercised in this maintenance pass.
 
 # X API
 
@@ -233,14 +234,14 @@ from functools import wraps
 def rate_limit_aware(func):
     @wraps(func)
     def wrapper(*args, **kwargs):
-        while True:
-            resp = func(*args, **kwargs)
-            remaining = int(resp.headers.get("x-rate-limit-remaining", 1))
-            if remaining > 0:
-                return resp
+        resp = func(*args, **kwargs)
+        remaining = int(resp.headers.get("x-rate-limit-remaining", 1))
+        if remaining <= 0:
             reset = int(resp.headers.get("x-rate-limit-reset", 0))
             wait = max(0, reset - int(time.time())) + 1
             time.sleep(wait)
+        # Preserve the original result. Never replay a write request here.
+        return resp
     return wrapper
 ```
 
@@ -320,6 +321,3 @@ Use `content-engine` skill to generate platform-native content, then post via X 
 - [Rate Limits Guide](https://developer.x.com/en/docs/twitter-api/rate-limits)
 - [OAuth 2.0 for X](https://developer.x.com/en/docs/authentication/oauth-2-0)
 - [Media Upload Guide](https://developer.x.com/en/docs/twitter-api/v1/media/upload-media)
-```
-
----
