@@ -1,0 +1,57 @@
+{
+  "skill_name": "bootstrapping-project-harness",
+  "evals": [
+    {
+      "id": 1,
+      "category": "new-repo-bootstrap",
+      "prompt": "我刚拉下来一个全新的 TypeScript + Python 混合桌面仓库，帮我按我的习惯配好 AGENTS.md、渐进式 skill 骨架和离线验收门禁。",
+      "expected_output": "Audits existing repo scripts first, creates a <=120-line root AGENTS.md with headless gate and context pointers, scaffolds a 4-layer .github/skills package, and runs bootstrap_and_lint_harness.py to verify.",
+      "files": [],
+      "expectations": [
+        "Inspects existing package/test scripts before generating configuration",
+        "Keeps root AGENTS.md <= 120 lines using Markdown context pointers rather than @path force-loads",
+        "Includes a deterministic script, unit tests, references, and evals.json in any scaffolded skill",
+        "Runs bootstrap_and_lint_harness.py lint --run-skill-tests to verify zero broken links or contract errors"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "subagent-latency-governance",
+      "prompt": "现在的验收子代理跑一轮要 40 多分钟，每次修完一个点重跑又从头读一遍代码和截图，怎么重构这套多代理验收机制？",
+      "expected_output": "Applies 3-layer generator/verifier separation, decouples verifier to low reasoning effort, enforces source-read bans and call budgets, and reuses the idle verifier via write_agent for Delta-Only re-checks.",
+      "files": [],
+      "expectations": [
+        "Shifts repeatable checks into a <2s deterministic offline/readback gate before launching subagents",
+        "Restricts black-box QA subagent from reading generator build internals and sets explicit tool-call budgets",
+        "Reuses the same idle subagent via write_agent for Delta-Only re-verification instead of cold-starting new tasks",
+        "Uses bounded JPEG screenshots rather than large PNG payloads during visual review"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "parallel-shared-app-safety",
+      "prompt": "我要开 3 个并行子会话同时往同一个共享平台应用里加三个业务模块，怎么防止撞页面 ID、菜单互相覆盖或触发网关 403？",
+      "expected_output": "Designs a 3-wave workflow: coordinator ownership preflight + mutually exclusive ID slot allocation, isolated Wave 2 module builds with throttled writes and checkpointing, and Wave 3 live-readback keyed merge.",
+      "files": [],
+      "expectations": [
+        "Runs account/target ownership preflight and pre-allocates mutually exclusive ID slots in Wave 1",
+        "Limits concurrent write bursts and backs off >=75s on sliding-window 403 rate limits",
+        "Persists per-wave deployment metadata for idempotent resume",
+        "Performs live readback + unique-key merge in Wave 3 instead of overwriting shared menus from stale snapshots"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "enterprise-git-and-desktop-sync",
+      "prompt": "我在本地修好了桌面端和动画音频代码，但桌面快捷方式打开还是旧行为，而且 git push 报 403，帮我排查和固化防呆规则。",
+      "expected_output": "Diagnoses installed copy drift vs repo build output (verifying build-info.json) and corporate proxy packfile size limits caused by binary audio commits, applying .gitignore + graceful test skips.",
+      "files": [],
+      "expectations": [
+        "Checks desktop shortcut target path and build-info.json parity against repository build output",
+        "Identifies large binary/audio commits in local git history exceeding proxy push limits",
+        "Keeps large media/model artifacts local-only via .gitignore while preserving working tree files",
+        "Updates tests to degrade/skip file-existence assertions cleanly in environments without local media"
+      ]
+    }
+  ]
+}

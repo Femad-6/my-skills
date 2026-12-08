@@ -1,7 +1,23 @@
 {
-  "snapshot_date": "2026-11-11",
+  "snapshot_date": "2026-12-08",
   "note": "Only source snapshots for the retained skills are included. Selected using locally available historical read/activation evidence; raw session records are not distributed.",
   "imports": [
+    {
+      "name": "bootstrapping-project-harness",
+      "destination": ".github/skills/bootstrapping-project-harness",
+      "source": "Femad-6/self-authored",
+      "version": "1.0.0",
+      "license": "MIT",
+      "files": {
+        "evals/evals.json": "6dc0a4a6409387c21f22fab1c0ab5bdbd98204648a98167df2987dd0f38bae9b",
+        "LICENSE": "ef145c3c12b6b5be07d2e15bd3bcdd98778614d27adc5e99ec414d1d59b374de",
+        "references/desktop-web-and-env-pitfalls.md": "7a143ca40bf9a7008b76f6211d41f930aa3afdbf710794c523100dc39cc4e7e9",
+        "references/multi-agent-and-gate-patterns.md": "2ac2b229e55c4292516dabef1691d226e7ef569f227e4b7541d5b4d2223c3391",
+        "scripts/bootstrap_and_lint_harness.py": "a2bc925492875cd7600ee3871fb958609c28501a466c570ae8c7d93118b705b2",
+        "SKILL.md": "b091af2d95731d37190a44243cb20058eb3ed32df88c13c93b8b73166514c7c6",
+        "tests/test_bootstrap_and_lint_harness.py": "2248ba4e106e3e5c61da7f946c9d489ab16a16a64080b7f8a428e610810474f0"
+      }
+    },
     {
       "name": "brainstorming",
       "destination": ".github/skills/brainstorming",
@@ -114,6 +130,76 @@
       }
     },
     {
+      "name": "codebase-design",
+      "destination": ".github/skills/codebase-design",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
+        "DEEPENING.md": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "DESIGN-IT-TWICE.md": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+      }
+    },
+    {
+      "name": "diagnosing-bugs",
+      "destination": ".github/skills/diagnosing-bugs",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "scripts/hitl-loop.template.sh": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503",
+        "SKILL.md": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d"
+      }
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "destination": ".github/skills/dispatching-parallel-agents",
+      "source": "obra/superpowers",
+      "version": "7.0.1",
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "55e5cdae31b34dcafb3cdeb7ca6e154ad3a1ab56da7e6b0d4cc8e1e098ecb5da",
+        "SKILL.md": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "domain-modeling",
+      "destination": ".github/skills/domain-modeling",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "ADR-FORMAT.md": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+        "agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+        "GLOSSARY-FORMAT.md": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL.md": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3"
+      }
+    },
+    {
+      "name": "engineering-rag-and-ir-pipelines",
+      "destination": ".github/skills/engineering-rag-and-ir-pipelines",
+      "source": "Femad-6/self-authored",
+      "version": "1.0.0",
+      "license": "MIT",
+      "files": {
+        "evals/evals.json": "73c8542308f07fd2f6fafdeea138907cc3ad9cff388a65c5239530ce33964091",
+        "LICENSE": "ef145c3c12b6b5be07d2e15bd3bcdd98778614d27adc5e99ec414d1d59b374de",
+        "references/document-ingestion-and-memory-control.md": "6799e72822e1fae86d029937e5a6c99e045cd10dd766f317a0e9f42a9f8c653a",
+        "references/ir-compiler-and-ontology-validation.md": "b1fc9a4e653faaf669d2b440bd0424f4b216b487a219919082410ad85747f296",
+        "references/rag-retrieval-and-citation-gates.md": "4335f5801ffe3b6b2cfc89f53751898e7c8b1b583d19bc907c08550c341ee188",
+        "scripts/rag_and_ir_audit.py": "27dfc920090982d96ba688d5b6757bc3c150acc68fcdaf21d88684247bb3fc49",
+        "SKILL.md": "a801e7183e30f3bb828bb12770b3a20a1425f6cd8bd1f88e7c79fe00a2c6a630",
+        "tests/test_rag_and_ir_audit.py": "8c31ce347ca6e756a2e4612c2838e8532d10d4cfdac30981c0514af1d16ed1bc"
+      }
+    },
+    {
       "name": "frontend-design",
       "destination": ".github/skills/frontend-design",
       "source": "local-reviewed-snapshot",
@@ -122,6 +208,18 @@
       "files": {
         "LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
         "SKILL.md": "8254e377881b60ef6963f035f100976141268915de6c6186f1a0b33ade903719"
+      }
+    },
+    {
+      "name": "grilling",
+      "destination": ".github/skills/grilling",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL.md": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2"
       }
     },
     {
@@ -135,6 +233,72 @@
       }
     },
     {
+      "name": "openspec-apply-change",
+      "destination": ".github/skills/openspec-apply-change",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "18ae032eb9337e7c4172da25647915234af58c05c9b57fdd628f475a4165d2f8"
+      }
+    },
+    {
+      "name": "openspec-archive-change",
+      "destination": ".github/skills/openspec-archive-change",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "1fbd39925e80be0481a89bf2976f59ae43974b991346475dab1e47f5a30524e8"
+      }
+    },
+    {
+      "name": "openspec-explore",
+      "destination": ".github/skills/openspec-explore",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "b3bb9dda386a526270026da4d5566373378ef23e097b88065a01de5fb36a8e23"
+      }
+    },
+    {
+      "name": "openspec-propose",
+      "destination": ".github/skills/openspec-propose",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "d17546961d0e4ccd0445e253e39668fa080355c300ebeec7b98b1bcb737e92be"
+      }
+    },
+    {
+      "name": "openspec-sync-specs",
+      "destination": ".github/skills/openspec-sync-specs",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "372af7ec3b433e35d629f5c6fed545fae20993cdf0182db474f7d2056c28060d"
+      }
+    },
+    {
+      "name": "openspec-update-change",
+      "destination": ".github/skills/openspec-update-change",
+      "source": "Fission-AI/OpenSpec",
+      "version": "1.15.0",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "7f478b75fcd5ba243710589e44333520ec1542267193209a17fd57c1e48b05ed",
+        "SKILL.md": "10bb77b8caf47bca15e357d9fae624189fb0e12c273bd7761eb59a3aa15cfcea"
+      }
+    },
+    {
       "name": "pdf",
       "destination": ".github/skills/pdf",
       "source": "local-reviewed-snapshot",
@@ -145,6 +309,35 @@
         "assets/pdf.png": "17da356d195d4e3fa24f9becbee6b8d9e60e13005762b5ab0809c520c76da6ee",
         "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
         "SKILL.md": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2"
+      }
+    },
+    {
+      "name": "prototype",
+      "destination": ".github/skills/prototype",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "LOGIC.md": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
+        "SKILL.md": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+        "UI.md": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+      }
+    },
+    {
+      "name": "rea-reverse-engineering",
+      "destination": ".github/skills/rea-reverse-engineering",
+      "source": "Femad-6/self-authored",
+      "version": "1.0.0",
+      "license": "MIT",
+      "files": {
+        "evals/evals.json": "cb7a09bfeca3e93c885c1f01d5a17a3627a7bab7f01615a25f60ee900c2a1327",
+        "LICENSE": "ef145c3c12b6b5be07d2e15bd3bcdd98778614d27adc5e99ec414d1d59b374de",
+        "references/evidence-contract.md": "5f971533b89f8332dd6e3df4f9b1d099362e2facb6f6229fbce22cbbe83e2eb5",
+        "references/preview-and-debugging.md": "f29c672c3b145471e2909b9ffb2f130f2d2ebd24a49237f36b181925908192ec",
+        "references/python-recovery.md": "b6db0e0e372e7f3b4e5023dcb8fd0fcd1ce474b9e6a79c703dd1ea1926136127",
+        "SKILL.md": "90f499d58c6b2941f661c5dbbeb67db8b2c5cb238d4a98740e1de0743abd0d2e"
       }
     },
     {
@@ -170,6 +363,45 @@
         "code-reviewer.md": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb",
         "SKILL.md": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
         "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "research",
+      "destination": ".github/skills/research",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33"
+      }
+    },
+    {
+      "name": "skill-creator",
+      "destination": ".github/skills/skill-creator",
+      "source": "local-reviewed-snapshot",
+      "version": null,
+      "license": "Apache-2.0",
+      "files": {
+        "agents/analyzer.md": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a",
+        "agents/comparator.md": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e",
+        "agents/grader.md": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a",
+        "assets/eval_review.html": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452",
+        "eval-viewer/generate_review.py": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb",
+        "eval-viewer/viewer.html": "a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa",
+        "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "references/schemas.md": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f",
+        "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scripts/aggregate_benchmark.py": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa",
+        "scripts/generate_report.py": "13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453",
+        "scripts/improve_description.py": "87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80",
+        "scripts/package_skill.py": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f",
+        "scripts/quick_validate.py": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365",
+        "scripts/run_eval.py": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f",
+        "scripts/run_loop.py": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21",
+        "scripts/utils.py": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1",
+        "SKILL.md": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf"
       }
     },
     {
@@ -208,27 +440,15 @@
       }
     },
     {
-      "name": "verification-before-completion",
-      "destination": ".github/skills/verification-before-completion",
-      "source": "obra/superpowers",
-      "version": "7.0.1",
+      "name": "to-spec",
+      "destination": ".github/skills/to-spec",
+      "source": "mattpocock/skills",
+      "version": null,
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "0eaad1a982ab8c95d8b938f1567f207dbc6fd9d172707b1e268e0cc8ab999705",
-        "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
-      }
-    },
-    {
-      "name": "dispatching-parallel-agents",
-      "destination": ".github/skills/dispatching-parallel-agents",
-      "source": "obra/superpowers",
-      "version": "7.0.1",
-      "license": "MIT",
-      "files": {
-        "agents/openai.yaml": "55e5cdae31b34dcafb3cdeb7ca6e154ad3a1ab56da7e6b0d4cc8e1e098ecb5da",
-        "SKILL.md": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        "agents/openai.yaml": "1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL.md": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
       }
     },
     {
@@ -248,6 +468,31 @@
         "references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
         "SKILL.md": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
         "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "verification-before-completion",
+      "destination": ".github/skills/verification-before-completion",
+      "source": "obra/superpowers",
+      "version": "7.0.1",
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "0eaad1a982ab8c95d8b938f1567f207dbc6fd9d172707b1e268e0cc8ab999705",
+        "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "writing-for-agents",
+      "destination": ".github/skills/writing-for-agents",
+      "source": "mattpocock/skills",
+      "version": null,
+      "license": "MIT",
+      "files": {
+        "agents/openai.yaml": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
+        "SKILL.md": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
       }
     }
   ],

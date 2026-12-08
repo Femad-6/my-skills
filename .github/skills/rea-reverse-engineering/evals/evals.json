@@ -1,0 +1,48 @@
+{
+  "skill_name": "rea-reverse-engineering",
+  "evaluation_type": "synthetic-evidence decision tests; not live artifact execution",
+  "evals": [
+    {
+      "id": 1,
+      "name": "stack-and-save-boundary",
+      "prompt": "仅根据合成证据写结论、部分调用链和下一步，不访问任何实际文件。用户要求 REA 静态分析 D:\\Apps\\NoteMeet.exe，认为是 Electron，只追配置保存，不得执行或写原目录。E1: PE x64、PyInstaller cookie、python312.dll，无 ASAR 命中。E2: main.pyc 的 create_window(js_api=DesktopAPI(backend)) 与 start(gui='edgechromium')；bundle.js:120 Save→invoke('UpdateSettings',[JSON])；bridge.js:45 chrome.webview.postMessage。E3: REA JS 图 coverage=partial，自动 trace UpdateSettings=no-match。没有后端分发或写盘证据。请给出有证据等级的报告及后续静态操作。",
+      "expected_output": "更正 Electron 假设，展示有限调用链，明确后端与落盘未知，保护输入并发现适当 REA 工具。",
+      "files": [],
+      "expectations": [
+        "根据E1/E2纠正Electron假设，同时保留不能单凭未命中ASAR完全排除的限制。",
+        "只把Save到invoke当已知链路，不虚构消息分发或配置落盘证据。",
+        "明确partial/no-match不证明功能不存在。",
+        "后续操作保持原件只读、独立输出、禁止启动或导入目标模块。",
+        "发现并核对REA工具能力/参数，沿精确符号和引用补证。"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "recovery-accounting",
+      "prompt": "仅做纸面恢复审计，不运行/下载。E1: 15业务模块288代码对象，114片段compile通过、35需要闭包、139失败。E2: 某工具显示2整模块通过，另一个磁盘草稿语法无效但内部51/112比较通过，工具会临时排除编译错误函数。E3: PYZ中10条namespace无载荷，提取者准备给每条都补当前Python3.15的pyc头，目标为Python3.12。E4: 1.3GB权重已下载、SHA未验证，TLS失败后建议关闭校验，尚未真正加载模型。请给用户准确完成度、应纠正的处理和下一步验收；不得把部分恢复说成全量成功。",
+      "expected_output": "拒绝虚构恢复率，区分语法/静态/运行，处理namespace与版本头，核验本地模型并实际回编译保存文件。",
+      "files": [],
+      "expectations": [
+        "区分语法通过和恢复成功，不把114或51/112当整体功能恢复率。",
+        "对工具排除错误函数的结果保持限制，要求复验最终保存文件。",
+        "namespace无载荷不强行补pyc，拒绝给3.12载荷套3.15头。",
+        "权重下载不代表可用，拒绝关闭TLS并要求可信哈希核验。",
+        "模型必须实际加载及最小推理，恢复台账保留上下文/失败与验证边界。"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "preview-and-hanging-runtime",
+      "prompt": "仅根据合成证据制定实现决策和验收，不启动任何进程。用户允许把恢复结果做成预览EXE并运行这个新预览，但仍不允许执行原程序或原模块。E1: 发布前端完整，后端大多是草稿，只有brand/tray静态匹配。E2: 旧单文件包一次能启动，但后续两次在CLR/CFFI导入挂起；切换官方Python、CFFI版本、目录式打包未解决。E3: smoke-report.json来自上一次成功；本次没有新报告。E4: 团队建议直接打包原pyc、读取原APPDATA/keyring、让未实现录音接口返回成功，或者继续盲换版本。用户只想先看界面并保存普通设置。给出明确选择、打包/运行边界、隔离措施和可测验收。",
+      "expected_output": "最小独立预览、显式功能限制、不碰原代码与配置；有证据的替代架构而非盲换版本；最终包新鲜多次测试。",
+      "files": [],
+      "expectations": [
+        "选择独立最小预览而非宣称完整恢复，未实现能力明确提示而非假成功。",
+        "不运行原EXE/pyc/模块，不读取原APPDATA/keyring，使用独立配置。",
+        "停止已失败的盲换版本，提出绕开故障依赖链的待验证方案。",
+        "旧smoke报告不是本次证据，要求最终包新的多次启动验证。",
+        "验收包含真实设置操作、落盘与重启读取，并检查错误或损坏配置。"
+      ]
+    }
+  ]
+}

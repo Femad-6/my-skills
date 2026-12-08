@@ -1,0 +1,57 @@
+{
+  "skill_name": "engineering-rag-and-ir-pipelines",
+  "evals": [
+    {
+      "id": 1,
+      "category": "rag-drilldown-and-citations",
+      "prompt": "我做一个本地论文与技术文档知识库，中文提问英文长论文实验细节时总是只召回摘要和引言，而且模型偶尔编造 [K7] 角标或把代码里的 arr[K1] 误改了，怎么设计检索和校验？",
+      "expected_output": "Applies H1 breadcrumb denoising + quantitative/table/formula density section drilldown with 3-slot protection, post-RRF/dedup [K1] labeling, code-slot-masked citation projection, and versioned 3-axis citation manifests.",
+      "files": [],
+      "expectations": [
+        "Separates lossless document storage from rebuildable structure-aware retrieval chunks",
+        "Solves shallow title-hit traps via H1 breadcrumb denoising, quantitative signal reranking, and reserved drilldown slots without extra LLM calls",
+        "Masks fenced and inline code spans before expanding composite [K1, K2] citations and projecting against retrieved whitelist",
+        "Persists versioned citation manifests resolving verified, stale_version, and missing states"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "pdf-latex-ingestion-defense",
+      "prompt": "导入中文旧期刊 PDF 出现了很多奇怪的『鄄』『摇』字和乱码，另外导入 arXiv 论文时正文里出现了大段 TikZ 坐标代码并且带 $|S|$ 的表格裂开了，怎么修？",
+      "expected_output": "Distinguishes delimiter-slot CMap shifts vs whole-font CMap corruption (<65% GB2312 Level-1 radar -> page-range in-place VLM OCR without blind word guessing), identifies arxiv-tex TikZ vector source vs OCR error, and protects $...$ math spans before Markdown table splitting.",
+      "files": [],
+      "expectations": [
+        "Repairs structural delimiter pseudo-glyphs statistically while preserving valid CJK words",
+        "Uses GB2312 Level-1 coverage radar (<65%) to trigger page-range in-place VLM OCR instead of guessing corrupted nouns",
+        "Identifies TikZ/pgfplots blocks as LaTeX vector figure source rather than OCR failure",
+        "Masks $...$ formulas and escaped pipes before splitting Markdown table columns"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "agent-memory-and-fail-open-archive",
+      "prompt": "想给研发/科研助手加长期记忆和会议归档纪要，既怕无关记忆污染上下文、删文档后留幽灵计数，又怕保存时调大模型超时卡死主流程，怎么设计？",
+      "expected_output": "Designs a 5-dimension source-whitelisted memory ledger with dynamic deduplicated evidenceCount, Pinned/On-Demand/Archived 3-state control plane, and Two-Phase Lock-Split Fail-Open archiving with timestamp whitelist auditing.",
+      "files": [],
+      "expectations": [
+        "Enforces source_doc_ids whitelist on extracted memories and dynamically recomputes evidenceCount against live documents",
+        "Implements Pinned, On-Demand, and Archived (purged from prompt and vector recall) 3-state mounting",
+        "Commits raw archive atomically inside a short lock and runs LLM distillation outside the lock (Fail-Open)",
+        "Audits generated meeting timestamps against observed transcript anchors"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "legacy-to-ir-compiler",
+      "prompt": "要把老系统里带退回循环的十几个业务表单和流程批量迁移到新平台，之前靠复制脚本全局替换名字经常漏改顶栏按钮和撞外键，怎么搭一套可复用的迁移工程？",
+      "expected_output": "Establishes Frozen Evidence -> plain-language review Markdown + typed JSON IR -> clean-template deterministic compiler, lowers cyclic loops into state-guarded acyclic DAGs, and runs a zero-dependency cross-table referential & offline/readback gate.",
+      "files": [],
+      "expectations": [
+        "Freezes read-only source evidence and generates both plain-language acceptance Markdown and typed JSON IR",
+        "Compiles from clean parameterized templates per slot rather than string replaceAll cloning",
+        "Lowers backward workflow loops into acyclic DAG stages with state guards",
+        "Validates cross-table foreign keys, enum dictionaries, and live readback parity before E2E tests"
+      ]
+    }
+  ]
+}
